@@ -1,6 +1,6 @@
 # Table of Contents
 
-## [MVP Feature List] 
+## [MVP Features List] 
 List of features needed for the minimum viable product, MVP
 
 ## [Front End Routes]
@@ -11,7 +11,7 @@ React Native Components used within project
 
 
 
-[MVP Feature List]: ./MVP-Features-List
+[MVP Features List]: ./MVP-Features-List
 
 [Front End Routes]: ./Front-End-Routes
 
